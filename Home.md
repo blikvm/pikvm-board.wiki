@@ -4,6 +4,7 @@ Using RPi Imager (Linux, MacOS and Windows)
 
 1、If you use raspberry pi computing modules such as CM3 or CM4 EMMC，you can initialize EMMC through the usbboot. If you use an SD card, you can see the 2 part directly.
 First, use the jumper cap to short the boot pin.Then connect the data cable to the USB OTG interface.Power on blikvm and observe the act light, the green light is always on.Taking Ubuntu system as an example:
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/wiki/emcc_boot.png)  
 ```
 # sudo apt-get install libusb-1.0-0-dev  
 # git clone --depth=1 https://github.com/raspberrypi/usbboot
@@ -11,8 +12,8 @@ First, use the jumper cap to short the boot pin.Then connect the data cable to t
 # make
 # sudo ./rpiboot
 ```
-If the content shown in the figure below appears, it indicates that EMMC initialization is successful.   
-![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/wiki/emcc_boot.png)
+If the content shown in the figure below appears, it indicates that EMMC initialization is successful.  
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/wiki/usbboot.png)
 
 2、Run RPi Imager:  
 ![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/wiki/rpi_iamge.png)
