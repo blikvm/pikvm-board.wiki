@@ -39,8 +39,8 @@ If the content shown in the figure below appears, it indicates that EMMC initial
 ## Setting up Wi-Fi
 1、Make filesystem writable using rw command.
 ```
-rw
-vim /etc/systemd/network/wlan0.network
+#rw
+#vim /etc/systemd/network/wlan0.network
 ```
 2、Create Wi-Fi settings file /etc/systemd/network/wlan0.network with following content:
 ```
@@ -65,7 +65,7 @@ systemctl enable wpa_supplicant@wlan0.service
 ```
 5、Make filesystem read-only again using ro command.
 ```
-ro
+#ro
 ```
 6、If you use 'ifconfig' command, can't find wlan0. Do:
 ```
