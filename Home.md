@@ -36,4 +36,5 @@ If the content shown in the figure below appears, it indicates that EMMC initial
 8、Remove the memory card after successful completion:  
 ![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/wiki/remove.png)
 
+## Connect wifi
 
