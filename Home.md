@@ -61,7 +61,7 @@ ClientIdentifier=mac
 ```
 4、Enable WPA-supplicant service:
 ```
-systemctl enable wpa_supplicant@wlan0.service
+#systemctl enable wpa_supplicant@wlan0.service
 ```
 5、Make filesystem read-only again using ro command.
 ```
