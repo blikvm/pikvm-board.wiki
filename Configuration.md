@@ -15,4 +15,5 @@ vim /boot.config.txt
 ro
 ```
 Now, reboot blikvm, and you can test 1080p 60hz input.
-<img src="/images/wiki/60fps.jpg" alt="60fps.jpg" style="zoom:80%;" />
+
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/wiki/60hz.jpg)  
