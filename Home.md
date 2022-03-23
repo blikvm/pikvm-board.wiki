@@ -208,4 +208,25 @@ The video encoding function of the Raspberry Pi is implemented by the HDMI-to-CS
 
 Used to install CM4
 
+## 3.Mechanical Diagram
 
+![image-20211212010344693](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/docs_image/2-8.png)
+
+## 4.Metal Shell
+
+<img src="https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/docs_image/2-9.png" alt="2-9.png" style="zoom:80%;" />
+
+The metal shell provides protection for the circuit board, and the equipped 5V DC brushless fan can enhance heat dissipation. SMA antenna hole is reserved on the shell, CM4 can use an external antenna.
+
+<img src="https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/docs_image/2-10.png" alt="2-9.png" style="zoom:80%;" />
+
+## 5.3D MODLE
+
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/3D_img/kvm2_img01.jpg)
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/3D_img/kvm2_img02.jpg)
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/3D_img/Translucent_img01.jpg)
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/3D_img/Translucent_img02.jpg)
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/pcb_img/kvm-1.jpg)
+![](https://github.com/ThomasVon2021/pikvm-CM4-Board/blob/main/images/pcb_img/kvm-2.jpg)
+
+In this path: **video/**, there are some 3D models of videos.  
