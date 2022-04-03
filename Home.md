@@ -1,5 +1,7 @@
 Welcome to the pikvm-CM4-Board wiki!
 ## Flashing the OS image
+From this video you can learn how to flash image quickly.<a href="https://www.youtube.com/watch?v=jp_mF1RknU4" target="_blank">How to flash the eMMC on a Raspberry Pi Compute Module 4 video</a>
+
 Using RPi Imager (Linux, MacOS and Windows)
 
 1、If you use raspberry pi computing modules such as CM3 or CM4 EMMC，you can initialize EMMC through the usbboot. If you use an SD card, you can see the 2 part directly.
