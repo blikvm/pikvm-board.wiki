@@ -1,5 +1,5 @@
 ## Support 1080p60hz HDMI input
-First in V2.2 version, there is CSI channel switch. This switch is switch 2 csi channels or 4 csi channels. You should try it.
+First in V2.2 version, there is CSI channel switch. This switch is switch 2 csi channels or 4 csi channels. You should try it.  
 1、 find edid file:
 ```
 rw
